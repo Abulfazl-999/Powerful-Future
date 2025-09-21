@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Powerful Future</title>
+  
+  <!-- Meta برای گوگل و سئو -->
+  <meta name="description" content="Powerful Future مجموعه‌ای از ویدیوهای آموزشی، علمی و الهام‌بخش است. مشاهده ویدیوها در آپارات، روبیکا و ایتا.">
+  <meta name="keywords" content="Powerful Future, آموزش, ویدیو, آپارات, روبیکا, ایتا">
+  <meta name="author" content="Powerful Future">
+  
+  <!-- استایل اصلی -->
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .video-container {
+      margin-bottom: 30px;
+    }
+    iframe {
+      width: 100%;
+      height: 480px;
+      border: none;
+    }
+    h2 {
+      color: #4CAF50;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #4CAF50;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    /* Responsive برای موبایل */
+    @media(max-width:600px){
+      iframe {
+        height: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- هدر سایت -->
+  <header>
+    <h1>Powerful Future</h1>
+    <p>مجموعه‌ای از ویدیوهای آموزشی، علمی و الهام‌بخش برای آینده‌ای قدرتمند</p>
+  </header>
+
+  <!-- محتوای اصلی -->
+  <main>
+    <h2>ویدیوهای ما</h2>
+
+    <!-- ویدیو اول (لینک خودت رو جایگزین videohash کن) -->
+    <div class="video-container">
+      <iframe src="https://www.aparat.com/video/video/embed/videohash1" allowfullscreen></iframe>
+    </div>
+
+    <!-- ویدیو دوم -->
+    <div class="video-container">
+      <iframe src="https://www.aparat.com/video/video/embed/videohash2" allowfullscreen></iframe>
+    </div>
+
+    <!-- ویدیو سوم -->
+    <div class="video-container">
+      <iframe src="https://www.aparat.com/video/video/embed/videohash3" allowfullscreen></iframe>
+    </div>
+
+    <p>برای اضافه کردن ویدیوهای بیشتر، فقط یک بخش <code>&lt;div class="video-container"&gt;...&lt;/div&gt;</code> جدید بساز و لینک آپاراتت رو جایگزین کن.</p>
+  </main>
+
+  <!-- فوتر سایت -->
+  <footer>
+    <h2>درباره Powerful Future</h2>
+    <p>
+      Powerful Future مجموعه‌ای از ویدیوهای آموزشی، علمی و الهام‌بخش است. هدف ما ایجاد محتوایی باکیفیت برای یادگیری، رشد فردی و الهام‌بخشی به آینده‌ای قدرتمند برای همه است.
+    </p>
+    <p>
+      📱 <a href="https://eitaa.com/Powerful_Future" target="_blank">کانال ایتا</a> |
+      📱 <a href="https://Rubika.ir/Powerful_Future" target="_blank">کانال روبیکا</a> |
+      🎥 <a href="https://www.aparat.com/Powerful_future" target="_blank">کانال آپارات</a>
+    </p>
+  </footer>
+
+</body>
+</html>
